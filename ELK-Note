@@ -1,0 +1,35 @@
+ELK STACK
+
+Elasticsearch: It is a distributed search and analytics engine. Near real-time full-text search & analytics over large volumes structured and unstructured data.
+All the data in Elasticsearch is internally stored in Apache Lucene(fully-featured text search engine library written in Java ) as an Inverted Text Data. NoSQL database.
+
+LOGSTASH: Data processing pipeline, ingests, transforms, and enriches data before sending it to Elasticsearch. It collects data from various sources, applies filters to prase and manipulate the data.
+
+KIBANA: It is a data visualization tool, interactive dashboards, centralized logging management.
+
+Indexing Process: When Indexed in elastisearch, it undergoes tokenization, and inverted indexing.
+
+Index:  Collection of database Organize data logically. 
+
+Document: Unit of information that can be indexed - Rows JSON 
+
+Fielsd: Coloumns
+
+Shard: Subdivide your index into multiple pieces
+
+Replica: Copies of Shards, Default 5 primary shards, one replica for each index. That means each index will consist of five primary shards, each shard will have one copy
+
+Elasticsearch ----> Indicies ---> Types ----> Documents
+
+Type: Logical index partition
+
+Apache Lucene query language also known as Query DSL(Domain Specific language)
+
+9200 port elastisearch
+5601 Kibana
+5044 logstash beats, 9600 logstsh api
+9300 cluster
+
+
+Beats like filebeat, metricbeat send data to logstash
+What is a Grok Filter? A Logstash plugin used to parse unstructured log data into structured, queryable fields (e.g., parsing Apache logs).
